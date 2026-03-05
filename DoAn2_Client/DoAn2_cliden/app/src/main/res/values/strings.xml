@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DoAn</string>
+    <string name="signup_link">
+    Chưa có tài khoản? <font color="#FF5722"><b>Đăng ký ngay</b></font>
+</string>
+    <string name="signup_link1">
+    Đã có tài khoản? <font color="#FF5722"><b>Đăng nhập</b></font>
+</string>
+</resources>

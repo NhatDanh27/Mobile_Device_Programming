@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true">  <!-- ✅ Thêm dòng này -->
+
+
+    <!-- Header -->
+    <include layout="@layout/activity_header" />
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:text="Hỗ trợ khẩn cấp"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#222"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp" />
+
+    <!-- Danh sách đường dây trợ giúp -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHelpLines"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="12dp"
+        android:scrollbars="vertical" />
+
+    <!-- Footer -->
+    <include layout="@layout/activity_footer" />
+
+</LinearLayout>

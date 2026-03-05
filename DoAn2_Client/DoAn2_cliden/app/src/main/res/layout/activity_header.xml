@@ -1,0 +1,23 @@
+<!-- res/layout/activity_header.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_header_gradient"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp"
+    android:elevation="4dp">
+
+
+
+    <TextView
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SOS Alert"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="6px"
+        android:layout_marginStart="8dp"/>
+</LinearLayout>

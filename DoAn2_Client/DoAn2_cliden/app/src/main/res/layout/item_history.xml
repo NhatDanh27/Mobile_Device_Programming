@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FAFAFA"
+    android:layout_marginBottom="8dp"
+    android:elevation="2dp">
+
+    <!-- Tên và số điện thoại -->
+    <TextView
+        android:id="@+id/tvNamePhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:textSize="16sp"
+        android:ellipsize="end"
+        android:singleLine="true" />
+
+    <!-- Nội dung tin nhắn -->
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#34495E"
+        android:textSize="14sp"
+        android:layout_marginTop="6dp"
+        android:ellipsize="none"
+        android:scrollHorizontally="false" />
+
+    <!-- Thời gian gửi -->
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#7F8C8D"
+        android:textSize="12sp"
+        android:layout_marginTop="6dp" />
+
+    <!-- Trạng thái SMS / Call -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="start">
+
+        <TextView
+            android:id="@+id/tvSmsStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SMS: Chưa gửi"
+            android:textColor="#E67E22"
+            android:textSize="12sp"
+            android:layout_marginEnd="16dp"
+            android:ellipsize="end"
+            android:singleLine="true" />
+
+        <TextView
+            android:id="@+id/tvCallStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Call: Chưa gọi"
+            android:textColor="#E74C3C"
+            android:textSize="12sp"
+            android:ellipsize="end"
+            android:singleLine="true" />
+
+    </LinearLayout>
+
+</LinearLayout>
